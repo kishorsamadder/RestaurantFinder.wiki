@@ -14,4 +14,23 @@
 
 <img width="778" alt="image" src="https://github.com/kishorsamadder/RestaurantFinder/assets/27721609/8b1c08b9-737b-42cc-a2ba-a8ff46fba607">
 
+5. When the user hits Reset Tiles, all letters are cleared.
+
+<img width="778" alt="image" src="https://github.com/kishorsamadder/RestaurantFinder/assets/27721609/3f3d08f6-91ca-47a5-9de4-f3f85a74bbe7">
+
+6. When the user clicks Save Score, it saved the score in H2 database in backend and shows the successful alert as shown in screen.
+
+<img width="1378" alt="image" src="https://github.com/kishorsamadder/RestaurantFinder/assets/27721609/f66d5c98-a861-4be2-9cfa-b53b16a4de90">
+
+7. If user click on save score button without entering any letter, it will show the alert message.
+
+<img width="1378" alt="image" src="https://github.com/kishorsamadder/RestaurantFinder/assets/27721609/deab1458-c2a2-4f8a-94fd-dd72cfc2e765">
+
+8. When the user clicks View Top Scores button, the top 10 scores will be displayed.
+
+<img width="1378" alt="image" src="https://github.com/kishorsamadder/RestaurantFinder/assets/27721609/2622337f-b0fa-4755-a7ca-57037d001772">
+
+9. If no score saved in db, it will show the alert message in below screen.
+
+<img width="1378" alt="image" src="https://github.com/kishorsamadder/RestaurantFinder/assets/27721609/a4dcca55-ea2b-4aa3-b0f1-9c2995137911">
 
