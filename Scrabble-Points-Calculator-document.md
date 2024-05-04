@@ -34,3 +34,5 @@
 
 <img width="1378" alt="image" src="https://github.com/kishorsamadder/RestaurantFinder/assets/27721609/a4dcca55-ea2b-4aa3-b0f1-9c2995137911">
 
+
+Here all the features completed.
